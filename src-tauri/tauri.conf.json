@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "identifier": "com.selamacademy.portal",
   "build": {
-    "frontendDist": "../build../dist",
+    "frontendDist": "../dist",
     "devUrl": "http://localhost:5173",
     "beforeDevCommand": "npm run dev",
     "beforeBuildCommand": "npm run build"
@@ -13,8 +13,8 @@
     "windows": [
       {
         "title": "Selam Academy - School Management Portal",
-        "width": 800,
-        "height": 600,
+        "width": 1280,
+        "height": 800,
         "resizable": true,
         "fullscreen": false
       }
@@ -38,4 +38,3 @@
     }
   }
 }
-
